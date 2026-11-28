@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Beacon — Black Friday 2026 deal finder</title>
+<meta name="description" content="26 real Black Friday and Cyber Monday deals, each price checked on 27 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">BLACK FRIDAY · CYBER MONDAY 2026</p>
+    <h1><a href="#/">Deal Beacon</a></h1>
+    <p class="tagline">Real deals, checked today — and an honest verdict on each one.</p>
+    <p class="checked-line">All 26 prices checked <strong>27 Nov 2026, 09:12 UTC</strong> at the store or in a deals source that names the store. Prices move all day — confirm at checkout.</p>
+    <dl class="stats">
+      <div><dt>Deals checked</dt><dd id="stat-deals">26</dd></div>
+      <div><dt>Average discount</dt><dd id="stat-avg">—</dd></div>
+      <div><dt>Biggest saving</dt><dd id="stat-best">—</dd></div>
+      <div><dt>New lows</dt><dd id="stat-lows">—</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Search and filter deals">
+    <label>Search <input id="q" type="search" placeholder="Try “airpods”, “dyson”, “TV”…"></label>
+    <label>Category <select id="cat"></select></label>
+    <label>Store <select id="store"></select></label>
+    <label>At least <select id="min">
+      <option value="0">any discount</option>
+      <option value="20">20% off</option>
+      <option value="35">35% off</option>
+      <option value="50">50% off</option>
+    </select></label>
+    <label>Verdict <select id="verdict">
+      <option value="All">any verdict</option>
+      <option value="new-low">NEW LOW</option>
+      <option value="strong">STRONG DEAL</option>
+      <option value="routine">ROUTINE SALE</option>
+    </select></label>
+    <label>Sort by <select id="sort">
+      <option value="discount">biggest discount</option>
+      <option value="savings">biggest saving</option>
+      <option value="priceAsc">lowest price</option>
+      <option value="priceDesc">highest price</option>
+    </select></label>
+    <button id="clear" type="button">Clear filters</button>
+  </section>
+  <p id="count-line" class="count" aria-live="polite"></p>
+  <div id="app"></div>
+</main>
+
+<footer class="wrap">
+  <h2>How this board is built</h2>
+  <p>Every deal on this page was found and checked by the maker on 27 November 2026, reading the price at the store or in a deals source that names the store. Each card says when its price was checked and where it was read. Nothing here is invented, and no price is from an earlier sale.</p>
+  <p><strong>Verdicts:</strong> NEW LOW means a source calls the price an all-time or new low. STRONG DEAL means 35% or more off, or $200 or more saved. ROUTINE SALE means a smaller cut — worth knowing, not worth rushing for.</p>
+  <p>Store links go to the store's own search for the product, so you land on the matching item. This site takes no affiliate cut and shows no ads. Sale runs through Cyber Monday, 30 November 2026.</p>
+  <p class="fine">Deal Beacon — an independent deal finder built for make.fun's Black Friday deal finder bounty. Not affiliated with any store named here.</p>
+</footer>
+
+<script type="module" src="/main.js"></script>
+</body>
+</html>
